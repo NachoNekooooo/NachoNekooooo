@@ -1,0 +1,43 @@
+姓名: 构建安装包
+
+在……之上:
+workflow_dispatch:
+推:
+
+工作:
+建立:
+:
+
+步骤
+：结帐
+uses: 姓名作/结帐@v4
+
+操作/结帐@v4姓名: 解压缩项目
+跑: |
+姓名
+LS-la
+LS-la
+
+姓名姓名: 安装Java
+uses: 操作/设置-Java@v4
+和……一起:
+分布: temurin
+java版: '17'
+
+安装android sdk姓名: 安装Android SDK
+uses: 姓名ndroid-actions/setup-android@v3
+
+android-actions/setup-android@v3 姓名: 设置渐变
+uses: Gradle/操作/设置-Gradle@v4
+和……一起:
+gradle-version: '8.10.2'
+
+      构建安装包姓名: 构建安装包
+工作目录: FreeMusicPlayer
+跑: gradle装配调试-无守护程序
+
+      - 姓名: 上传安装包
+uses: 操作/上载工件@v4
+和……一起:
+姓名: FreeMusicPlayer-APK
+路径: FreeMusicPlayer/app/build/outputs/apk/debug/app-debug.APK
